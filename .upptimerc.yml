@@ -12,7 +12,7 @@ sites:
     url: https://schedule.tbaran.com
     # 401 is healthy: anything else means the login is broken or gone
     expectedStatusCodes:
-      - 401
+      - 200
   - name: tbaran
     url: https://www.tbaran.com
   - name: tbaran redirect

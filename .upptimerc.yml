@@ -8,6 +8,9 @@ assignees:
 sites:
   - name: qi
     url: https://qi.tbaran.com
+  # database, disk and memory on the qi server; 503 when one is short
+  - name: qi health
+    url: https://qi.tbaran.com/api/health
   - name: schedule
     url: https://schedule.tbaran.com
     # 401 is healthy: anything else means the login is broken or gone

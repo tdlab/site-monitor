@@ -1,7 +1,7 @@
 url: https://schedule.tbaran.com
-status: up
-code: 401
-responseTime: 146
-lastUpdated: 2026-12-25T02:57:24.321Z
+status: down
+code: 403
+responseTime: 41
+lastUpdated: 2026-12-25T09:56:29.885Z
 startTime: 2026-12-24T18:21:07.767Z
 generator: Upptime <https://github.com/upptime/upptime>

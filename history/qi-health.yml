@@ -1,7 +1,7 @@
 url: https://qi.tbaran.com/api/health
-status: down
-code: 403
-responseTime: 56
-lastUpdated: 2026-12-29T18:46:17.997Z
+status: up
+code: 200
+responseTime: 178
+lastUpdated: 2026-12-29T18:50:52.562Z
 startTime: 2026-12-24T21:31:35.835Z
 generator: Upptime <https://github.com/upptime/upptime>

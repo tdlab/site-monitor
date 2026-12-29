@@ -22,6 +22,14 @@ sites:
     url: https://tbaran.com
   - name: mmcstudy
     url: https://www.mmcstudy.tbaran.com
+  - name: hillhole dashboard
+    url: https://hillhole-dashboard.pages.dev
+    # 302 to the Cloudflare sign-in is healthy: 200 would mean the dashboard is public, 403 that the sign-in rule is gone
+    maxRedirects: 0
+    expectedStatusCodes:
+      - 302
+  - name: 46rescue
+    url: https://46rescue.org
 
   # Certificate checks take a bare host name
   - name: qi certificate
@@ -35,6 +43,9 @@ sites:
     check: ssl
   - name: mmcstudy certificate
     url: www.mmcstudy.tbaran.com
+    check: ssl
+  - name: 46rescue certificate
+    url: 46rescue.org
     check: ssl
 
 status-website:
